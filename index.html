@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação</title>
+
+    <script src="js/script.js" defer></script>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    
+     <div id="geral">
+
+       <h3>Comércio Eletrônico</h3>
+       <div id="div-form-elet">
+       <form id="form-elet">
+
+       <label for="descrição">Descrição do produto:</label>
+       <input type="text" name="descrição" id="descrição">
+
+       <label for="valor unitario">Valor Unitário:</label>
+       <input type="number" id="valor" step="0.01" required>
+
+       <label for="quantidade">Quantidade:</label>
+       <input type="number" id="quantidade">
+
+       <button type="submit">Analisar</button>
+       <button type="reset">Limpar</button>     
+
+    </form>
+</div>
+      <hr>
+
+       <h2>Lista de Produtos</h2>
+
+                <p>Descrição</p>
+                <p>Valor Unitário</p>
+                <p>Quantidade</p>
+                <p>Valor Total</p>
+                
+                <div id="div-list-elet"></div>
+    
+
+</div>
+
+</body>
+</html>
