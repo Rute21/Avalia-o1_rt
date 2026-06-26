@@ -34,6 +34,8 @@ const listElet = () =>{
         adicional = "20% = R$ " + (total * 0.20).toFixed(2);
     }
 
+    listElet();
+
 
     let produto = {
         descricao,
@@ -58,8 +60,5 @@ const listElet = () =>{
       })
       
 
-    listElet();
-
     FormElet.reset();
-}
-}) 
+}});
